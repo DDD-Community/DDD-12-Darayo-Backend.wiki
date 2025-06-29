@@ -6,4 +6,5 @@ Welcome to the DDD-12-Darayo-Backend wiki!
 - TestContainer
 - Firebase Cloud Messaging
 
-## [컨벤션](https://github.com/DDD-Community/DDD-12-Darayo-Backend/wiki/Darayo-Backend-Convention)
+## 문서 링크
+[컨벤션](https://github.com/DDD-Community/DDD-12-Darayo-Backend/wiki/Darayo-Backend-Convention)
